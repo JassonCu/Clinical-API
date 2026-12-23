@@ -1,0 +1,14 @@
+# Hadolint configuration
+
+failure-threshold: warning
+
+# Require trusted registries for base images.
+trustedRegistries:
+  - docker.io
+  - mcr.microsoft.com
+  - ghcr.io
+
+# Do not ignore security rules globally.
+ignored: []
+
+# Dockerfile label conventions can be added later.
